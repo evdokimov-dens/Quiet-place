@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Контакты и заявка на бронирование — база отдыха «Тихое место»</title>
+<meta name="description" content="Свяжитесь с базой отдыха «Тихое место» или оставьте заявку на бронирование — укажите дом, даты и телефон, мы перезвоним.">
+<link rel="canonical" href="https://tihoe-mesto.ru/kontakty.html">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark">ТМ</span>Тихое место</a>
+    <nav class="nav-desktop">
+      <a href="o-nas.html" class="nav-link">О месте</a>
+      <a href="doma.html" class="nav-link">Дома</a>
+      <a href="banya.html" class="nav-link">Баня</a>
+      <a href="uslugi.html" class="nav-link">Услуги</a>
+      <a href="blog.html" class="nav-link">Блог</a>
+      <a href="pravila.html" class="nav-link">Правила</a>
+      <a href="kontakty.html" class="nav-link is-active">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <a href="tel:+79999999999" class="header-phone">+7 (999) 999-99-99</a>
+      <a href="#booking" class="btn btn-primary">Оставить заявку</a>
+      <button class="burger" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav">
+  <a href="o-nas.html">О месте</a>
+  <a href="doma.html">Дома</a>
+  <a href="banya.html">Баня</a>
+  <a href="uslugi.html">Услуги</a>
+  <a href="blog.html">Блог</a>
+  <a href="pravila.html">Правила</a>
+  <a href="kak-dobratsya.html">Как добраться</a>
+  <a href="kontakty.html">Контакты</a>
+  <a href="tel:+79999999999" class="header-phone">+7 (999) 999-99-99</a>
+</div>
+
+<main>
+
+  <section style="padding-top:9rem;padding-bottom:0;">
+    <div class="container">
+      <p class="kicker">Мы на связи</p>
+      <h1 style="margin-top:0.8rem">Контакты</h1>
+
+      <div class="contact-grid" style="margin-top:3rem;">
+        <div>
+          <p class="lede">
+            По общим вопросам — звоните на основной номер. Если уже выбрали конкретный дом,
+            удобнее сразу связаться с его хозяином — контакты указаны на странице каждого дома.
+          </p>
+          <dl class="contact-list">
+            <div><dt>Телефон</dt><dd><a href="tel:+79999999999">+7 (999) 999-99-99</a></dd></div>
+            <div><dt>Почта</dt><dd style="font-size:1.1rem;"><a href="mailto:info@tihoe-mesto.ru">info@tihoe-mesto.ru</a></dd></div>
+            <div><dt>Адрес</dt><dd>Самарская область, Ставропольский район,<br>с. Выселки, мкр. Вишнёвый цвет</dd></div>
+            <div><dt>Соцсети</dt><dd style="font-size:1.1rem;"><a href="https://vk.ru/tihoe_mesto_tlt" target="_blank" rel="noopener">ВКонтакте</a></dd></div>
+          </dl>
+        </div>
+        <div class="owner-card" style="align-self:start;">
+          <p class="kicker">Контакты по домам</p>
+          <ul style="margin-top:1rem;display:flex;flex-direction:column;gap:0.9rem;">
+            <li style="display:flex;justify-content:space-between;"><a href="dom-1.html">Дом №1 — Ирина</a><a href="tel:+79990000001">+7 999 000-00-01</a></li>
+            <li style="display:flex;justify-content:space-between;"><a href="dom-2.html">Дом №2 — Алексей</a><a href="tel:+79990000002">+7 999 000-00-02</a></li>
+            <li style="display:flex;justify-content:space-between;"><a href="dom-3.html">Дом №3 — Марина</a><a href="tel:+79990000003">+7 999 000-00-03</a></li>
+            <li style="display:flex;justify-content:space-between;"><a href="dom-4.html">Дом №4 — Сергей</a><a href="tel:+79990000004">+7 999 000-00-04</a></li>
+            <li style="display:flex;justify-content:space-between;"><a href="dom-5.html">Дом №5 — Ольга</a><a href="tel:+79990000005">+7 999 000-00-05</a></li>
+            <li style="display:flex;justify-content:space-between;"><a href="banya.html">Баня</a><a href="tel:+79999999999">+7 999 999-99-99</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ОБЩАЯ ФОРМА ЗАЯВКИ ===== -->
+  <section id="booking">
+    <div class="container" style="max-width:760px;">
+      <div class="text-center" style="margin-bottom:2.5rem;">
+        <p class="kicker">Бронирование</p>
+        <h2 class="mt-2">Оставить заявку</h2>
+        <p class="lede mx-auto mt-2">Укажите дом, который понравился, и удобные даты — мы перезвоним, чтобы обсудить детали и подтвердить бронирование.</p>
+      </div>
+
+      <form class="booking-form" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="houseSelect">Дом или баня</label>
+            <select id="houseSelect" name="house" required>
+              <option value="">Ещё не решил(а)</option>
+              <option value="Дом №1">Дом №1</option>
+              <option value="Дом №2">Дом №2</option>
+              <option value="Дом №3">Дом №3</option>
+              <option value="Дом №4">Дом №4</option>
+              <option value="Дом №5">Дом №5</option>
+              <option value="Баня">Баня</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="datesK">Желаемые даты</label>
+            <input type="text" id="datesK" name="dates" placeholder="например, 12–14 сентября" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="guestsK">Гостей (взрослые/дети)</label>
+            <input type="text" id="guestsK" name="guests" placeholder="например, 4 взрослых, 2 детей">
+          </div>
+          <div class="field">
+            <label for="petsK">Питомцы</label>
+            <input type="text" id="petsK" name="pets" placeholder="например, 1 собака небольшая">
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="nameK">Ваше имя</label>
+            <input type="text" id="nameK" name="name" required>
+          </div>
+          <div class="field">
+            <label for="phoneK">Телефон</label>
+            <input type="tel" id="phoneK" name="phone" placeholder="+7" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="noteK">Комментарий</label>
+          <textarea id="noteK" name="note"></textarea>
+        </div>
+        <label class="consent">
+          <input type="checkbox" required>
+          <span>Согласен(а) с <a href="policy.html" target="_blank">политикой обработки персональных данных</a> и даю согласие на обработку указанных данных для связи по заявке.</span>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">Отправить заявку</button>
+      </form>
+
+      <div class="form-success">
+        <h3>Заявка отправлена</h3>
+        <p>Спасибо! Мы свяжемся с вами в ближайшее время, чтобы подтвердить бронирование.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">Тихое место</span>
+        <p>База отдыха на берегу озера в 20 минутах от Тольятти.</p>
+        <div class="social-row">
+          <a href="https://vk.ru/tihoe_mesto_tlt" aria-label="ВКонтакте" target="_blank" rel="noopener">VK</a>
+          <a href="#" aria-label="Instagram" target="_blank" rel="noopener">IG</a>
+        </div>
+        <p style="font-size:0.72rem;color:rgba(255,255,255,.45);margin-top:0.8rem;max-width:26em;">Instagram — продукт компании Meta, деятельность которой признана экстремистской и запрещена на территории РФ.</p>
+      </div>
+      <div>
+        <h4>Разделы</h4>
+        <ul><li><a href="doma.html">Дома</a></li><li><a href="banya.html">Баня</a></li><li><a href="uslugi.html">Доп. услуги</a></li><li><a href="blog.html">Блог</a></li></ul>
+      </div>
+      <div>
+        <h4>Информация</h4>
+        <ul><li><a href="pravila.html">Правила пребывания</a></li><li><a href="kak-dobratsya.html">Как добраться</a></li><li><a href="otzyvy.html">Отзывы</a></li><li><a href="policy.html">Политика конфиденциальности</a></li></ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul><li><a href="tel:+79999999999">+7 (999) 999-99-99</a></li><li><a href="mailto:info@tihoe-mesto.ru">info@tihoe-mesto.ru</a></li><li>Тольятти, мкр. Вишнёвый цвет, с. Выселки</li></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 «Тихое место». Все права защищены.</span>
+      <a href="policy.html">Политика обработки персональных данных</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
